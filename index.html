@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Time Series Agents — Survey &amp; Paper Cards</title>
+  <meta name="description" content="Time Series Agents: A Survey of LLMs, Harness Architectures, and Evaluation. 163 Paper Cards, 607 modules, 320 verified citations, and an agent skill.">
+  <meta property="og:title" content="Time Series Agents: A Survey of LLMs, Harness Architectures, and Evaluation">
+  <meta property="og:image" content="docs/assets/overview.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <!-- Floating Frosted-White Apple Nav -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="nav-brand" href="#top">
+        <span class="prism-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Time Series Agents</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#formula">Architecture</a>
+        <a href="#deck">Paper Cards</a>
+        <a href="#connections">Connections</a>
+        <a href="#skill">Agent Skill</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-sm btn-outline" href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey" target="_blank" rel="noopener">
+          <span>★</span>
+          <span id="navStarCount">GitHub</span>
+        </a>
+        <a class="btn btn-sm btn-primary" href="paper/Time-Series-Agents-Survey.pdf" target="_blank" rel="noopener">Read PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero — Pure White, Zero Authors, Minimal Crisp Copy -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-pill">
+        <i></i>
+        <span>163 Works · 607 Modules · Open Paper Cards</span>
+      </div>
+
+      <h1 class="hero-title">
+        Time Series Agents.<br>
+        <span class="hero-gradient">LLMs, Harness &amp; Evaluation.</span>
+      </h1>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="paper/Time-Series-Agents-Survey.pdf" target="_blank" rel="noopener">Read Paper (PDF)</a>
+        <a class="btn btn-secondary" href="#deck">♠ Paper Cards</a>
+        <a class="btn btn-secondary" href="#connections">Paper Connections</a>
+        <a class="btn btn-outline" href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+
+      <!-- Strict 12-Column KPI Strip (6 × col-2) -->
+      <div class="grid-12 kpi-strip">
+        <div class="kpi-card col-2">
+          <div class="kpi-val" id="statWorks">163</div>
+          <div class="kpi-label">Reviewed Works</div>
+        </div>
+        <div class="kpi-card col-2">
+          <div class="kpi-val" id="statModules">607</div>
+          <div class="kpi-label">Modules</div>
+        </div>
+        <div class="kpi-card col-2">
+          <div class="kpi-val" id="statCitations">320</div>
+          <div class="kpi-label">In-Corpus Citations</div>
+        </div>
+        <div class="kpi-card col-2">
+          <div class="kpi-val">246</div>
+          <div class="kpi-label">References</div>
+        </div>
+        <div class="kpi-card col-2">
+          <div class="kpi-val" id="statLinks">116</div>
+          <div class="kpi-label">Official Links</div>
+        </div>
+        <a class="kpi-card col-2" href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey/stargazers" target="_blank" rel="noopener">
+          <div class="kpi-val" id="heroStarVal">★ —</div>
+          <div class="kpi-label" id="heroStarSub">GitHub Stars</div>
+        </a>
+      </div>
+
+      <!-- Overview Diagram -->
+      <div class="hero-frame">
+        <img src="docs/assets/overview.png" alt="How a Time Series Agent is built: LLM caller, General Harness, General Time Series Harness, Task-Specific Harness, and four evaluation criteria.">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Architecture & Bento Insights (12-Column All-White Grid) -->
+  <section class="section" id="formula">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Architecture &amp; Findings</span>
+          <h2 class="section-title">One formula. Four layers.</h2>
+        </div>
+        <span class="section-aside">Reuse · Adapt · Redesign</span>
+      </div>
+
+      <div class="grid-12">
+        <!-- Row 1: Formula Explorer (col-12) -->
+        <div class="card col-12">
+          <div class="formula-bar" role="tablist" aria-label="Four-term agent formula">
+            <span class="formula-lhs">Time Series Agent</span>
+            <span class="formula-op">≈</span>
+            <button class="term-chip active" data-layer="LLM" role="tab" aria-selected="true">
+              <span class="dot"></span><span>LLM Side</span><span class="cnt">46</span>
+            </button>
+            <span class="formula-op">+</span>
+            <button class="term-chip" data-layer="GH" role="tab" aria-selected="false">
+              <span class="dot"></span><span>General Harness</span><span class="cnt">62</span>
+            </button>
+            <span class="formula-op">+</span>
+            <button class="term-chip" data-layer="GTS" role="tab" aria-selected="false">
+              <span class="dot"></span><span>General Time Series Harness</span><span class="cnt">67</span>
+            </button>
+            <span class="formula-op">+</span>
+            <button class="term-chip" data-layer="TSK" role="tab" aria-selected="false">
+              <span class="dot"></span><span>Task-Specific Harness</span><span class="cnt">138</span>
+            </button>
+          </div>
+          <div class="formula-detail" id="formulaDetail"></div>
+        </div>
+
+        <!-- Row 2: Growth Chart (col-8) + Evaluation Rings (col-4) -->
+        <div class="card col-8">
+          <div class="bento-top">
+            <div>
+              <div class="bento-kicker">Aug 2023 – Oct 2026</div>
+              <h3 class="bento-title">Growth by Layer</h3>
+            </div>
+            <div class="seg" id="chartModeToggle">
+              <button class="seg-btn active" data-mode="cumulative">Cumulative</button>
+              <button class="seg-btn" data-mode="quarterly">Quarterly</button>
+            </div>
+          </div>
+          <div class="chart-wrap" id="growthChartWrap"></div>
+          <div class="chart-legend" id="growthChartLegend">
+            <span><i style="background:var(--tsk)"></i>TSK (138 · 6.9 mo)</span>
+            <span><i style="background:var(--gts)"></i>GTS (67 · 5.7 mo)</span>
+            <span><i style="background:var(--gh)"></i>GH (62 · 7.3 mo)</span>
+            <span><i style="background:var(--llm)"></i>LLM (46 · 9.2 mo)</span>
+          </div>
+        </div>
+
+        <div class="card col-4">
+          <div class="bento-top">
+            <div>
+              <div class="bento-kicker">Evaluation Coverage</div>
+              <h3 class="bento-title">Four Criteria</h3>
+            </div>
+          </div>
+          <div class="eval-rings" id="evalRings"></div>
+        </div>
+
+        <!-- Row 3: 4x2 Task Grid (col-7) + Silo Bars (col-5) -->
+        <div class="card col-7">
+          <div class="bento-top">
+            <div>
+              <div class="bento-kicker">4 × 2 Task Grid</div>
+              <h3 class="bento-title">Coverage &amp; Empty Frontiers</h3>
+            </div>
+          </div>
+          <div class="task-matrix" id="taskMatrix"></div>
+        </div>
+
+        <div class="card col-5">
+          <div class="bento-top">
+            <div>
+              <div class="bento-kicker">Infrastructure Gap</div>
+              <h3 class="bento-title">Task Silos vs. Reuse</h3>
+            </div>
+          </div>
+          <div class="silo-bars">
+            <div>
+              <div class="silo-row-top"><span>TSK vs. GTS Works</span><strong>138 vs. 67</strong></div>
+              <div class="silo-track">
+                <div class="silo-fill" style="width:67.3%;background:var(--tsk)"></div>
+                <div class="silo-fill" style="width:32.7%;background:var(--gts)"></div>
+              </div>
+            </div>
+            <div>
+              <div class="silo-row-top"><span>Controlled Tests (TSK vs. GTS)</span><strong>75% vs. 21%</strong></div>
+              <div class="silo-track">
+                <div class="silo-fill" style="width:75%;background:var(--tsk)"></div>
+                <div class="silo-fill" style="width:21%;background:var(--gts)"></div>
+              </div>
+            </div>
+            <div>
+              <div class="silo-row-top"><span>GTS Cross-Cell Reuse</span><strong>40%</strong></div>
+              <div class="silo-track">
+                <div class="silo-fill" style="width:40%;background:var(--gh)"></div>
+              </div>
+            </div>
+            <div>
+              <div class="silo-row-top"><span>GTS in Tools &amp; Execution</span><strong>82%</strong></div>
+              <div class="silo-track">
+                <div class="silo-fill" style="width:82%;background:var(--llm)"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Interactive Poker-Style Paper Card Deck ("翻牌子") -->
+  <section class="section" id="deck">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Paper Cards · 163 Works</span>
+          <h2 class="section-title">Deal &amp; flip any paper.</h2>
+        </div>
+        <span class="section-aside">Click card to flip · Full Card for quotes</span>
+      </div>
+
+      <!-- Clean Single-Baseline Apple Toolbar -->
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <div class="search-input">
+            <span>⌕</span>
+            <input type="search" id="deckSearch" placeholder="Search papers, modules, quotes...">
+          </div>
+          <div class="seg" id="layerFilters" aria-label="Filter by layer">
+            <button class="seg-btn active" data-layer="ALL">All</button>
+            <button class="seg-btn" data-layer="LLM">LLM</button>
+            <button class="seg-btn" data-layer="GH">GH</button>
+            <button class="seg-btn" data-layer="GTS">GTS</button>
+            <button class="seg-btn" data-layer="TSK">TSK</button>
+          </div>
+        </div>
+
+        <div class="toolbar-group">
+          <button class="btn btn-md btn-primary" id="btnShuffle">♠ Deal 7</button>
+          <button class="btn btn-md btn-outline" id="btnFlipAll">Flip</button>
+          <button class="btn btn-md btn-outline" id="btnPrevHand" aria-label="Previous hand">←</button>
+          <button class="btn btn-md btn-outline" id="btnNextHand" aria-label="Next hand">→</button>
+          <div class="seg" id="deckViewToggle">
+            <button class="seg-btn active" data-view="hand">Hand</button>
+            <button class="seg-btn" data-view="grid">Grid</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="deck-meta">
+        <div id="deckStatusText">Loading 163 Paper Cards...</div>
+        <div id="activeCellWrap"></div>
+      </div>
+
+      <div class="poker-table">
+        <div class="poker-hand" id="cardStage"></div>
+        <div class="hand-nav" id="handNav"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Paper Connection Graph (Pure White Studio Canvas) -->
+  <section class="section" id="connections">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Paper Connections</span>
+          <h2 class="section-title">320 citations. 4 layers. 4 shapes.</h2>
+        </div>
+        <span class="section-aside">Color = Layer · Shape = Role</span>
+      </div>
+
+      <div class="graph-shell">
+        <div class="graph-toolbar">
+          <div class="toolbar-group">
+            <div class="seg" id="graphLayoutToggle">
+              <button class="seg-btn active" data-layout="constellation">Constellation</button>
+              <button class="seg-btn" data-layout="timeline">Timeline</button>
+            </div>
+            <div class="seg" id="graphEdgeToggle">
+              <button class="seg-btn active" data-edges="citations">Citations</button>
+              <button class="seg-btn" data-edges="both">All Links</button>
+              <button class="seg-btn" data-edges="similarity">Similarity</button>
+            </div>
+          </div>
+
+          <div class="toolbar-group">
+            <div class="seg" id="graphLayerToggle">
+              <button class="seg-btn active" data-glayer="ALL">All</button>
+              <button class="seg-btn" data-glayer="LLM">LLM</button>
+              <button class="seg-btn" data-glayer="GH">GH</button>
+              <button class="seg-btn" data-glayer="GTS">GTS</button>
+              <button class="seg-btn" data-glayer="TSK">TSK</button>
+            </div>
+            <div class="search-input" style="width:200px">
+              <span>⌕</span>
+              <input type="search" id="graphSearch" placeholder="Find paper...">
+            </div>
+          </div>
+        </div>
+
+        <div class="graph-canvas-wrap" id="graphCanvasWrap">
+          <canvas id="paperGraphCanvas"></canvas>
+
+          <aside class="graph-inspector is-hidden" id="graphInspector" aria-live="polite"></aside>
+
+          <div class="graph-legend">
+            <div class="legend-group">
+              <span class="legend-item"><i class="shape-icon" style="background:var(--llm);border-radius:50%"></i>LLM</span>
+              <span class="legend-item"><i class="shape-icon" style="background:var(--gh);border-radius:50%"></i>GH</span>
+              <span class="legend-item"><i class="shape-icon" style="background:var(--gts);border-radius:50%"></i>GTS</span>
+              <span class="legend-item"><i class="shape-icon" style="background:var(--tsk);border-radius:50%"></i>TSK</span>
+            </div>
+            <span class="legend-sep"></span>
+            <div class="legend-group">
+              <span class="legend-item">● Feedback</span>
+              <span class="legend-item">◆ Fixed</span>
+              <span class="legend-item">⬡ LLM-Side</span>
+              <span class="legend-item">■ Benchmark</span>
+            </div>
+            <span class="legend-sep"></span>
+            <div class="legend-group">
+              <span class="legend-item"><span style="color:var(--llm)">→</span> Cites</span>
+              <span class="legend-item"><span style="color:var(--gts)">←</span> Cited By</span>
+            </div>
+          </div>
+
+          <div class="graph-zoom">
+            <button class="zoom-btn" id="btnZoomIn" title="Zoom in">+</button>
+            <button class="zoom-btn" id="btnZoomOut" title="Zoom out">−</button>
+            <button class="zoom-btn" id="btnZoomReset" title="Reset view">⟲</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Agent Skill & Open Artifacts (Strict 6 + 6 Grid) -->
+  <section class="section" id="skill">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Claude Code &amp; Codex</span>
+          <h2 class="section-title">Agent Skill &amp; Open Data.</h2>
+        </div>
+        <span class="section-aside">Standard library only</span>
+      </div>
+
+      <div class="grid-12">
+        <div class="card col-6">
+          <div class="code-block">
+            <span class="code-block-label">Install Skill</span>
+            <button class="copy-btn" data-copy="git clone --depth 1 https://github.com/PoorOtterBob/Time-Series-Agents-Survey.git&#10;mkdir -p ~/.claude/skills &amp;&amp; cp -r Time-Series-Agents-Survey/skills/time-series-agents ~/.claude/skills/">Copy</button>
+<pre style="margin:0">git clone --depth 1 https://github.com/PoorOtterBob/Time-Series-Agents-Survey.git
+mkdir -p ~/.claude/skills &amp;&amp; cp -r Time-Series-Agents-Survey/skills/time-series-agents ~/.claude/skills/</pre>
+          </div>
+
+          <div class="code-block">
+            <span class="code-block-label">CLI Query</span>
+            <button class="copy-btn" data-copy="python3 scripts/query_cards.py --layer GTS --function context_memory&#10;python3 scripts/query_cards.py --work zhengaeromosaic">Copy</button>
+<pre style="margin:0">python3 scripts/query_cards.py --layer GTS --function context_memory
+python3 scripts/query_cards.py --work zhengaeromosaic</pre>
+          </div>
+
+          <div class="res-grid">
+            <a class="res-tile" href="paper/Time-Series-Agents-Survey.pdf" target="_blank" rel="noopener">
+              <strong>Survey PDF ↗</strong>
+              <span>51 pages · Full manuscript</span>
+            </a>
+            <a class="res-tile" href="data/paper_cards.json" target="_blank" rel="noopener">
+              <strong>paper_cards.json ↗</strong>
+              <span>163 works · 607 modules</span>
+            </a>
+            <a class="res-tile" href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey/blob/main/docs/official-resources.md" target="_blank" rel="noopener">
+              <strong>Official Links ↗</strong>
+              <span>116 code &amp; data URLs</span>
+            </a>
+            <a class="res-tile" href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey/blob/main/skills/time-series-agents/SKILL.md" target="_blank" rel="noopener">
+              <strong>SKILL.md ↗</strong>
+              <span>Agent skill specification</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="card col-6">
+          <div class="prompt-list">
+            <button class="prompt-item" data-copy="Which shared GTS modules handle information cutoff or look-ahead leakage? Quote the supporting evidence.">
+              <div>
+                <span class="prompt-tag">Safeguards</span>
+                Which shared GTS modules handle information cutoff or look-ahead leakage?
+              </div>
+              <span class="prompt-copy">Copy</span>
+            </button>
+            <button class="prompt-item" data-copy="I forecast hourly electricity load and must flag anomalies for operators. Design a Time Series Agent: what to reuse (GH), adapt (GTS), and redesign (TSK), and how to evaluate it.">
+              <div>
+                <span class="prompt-tag">Design</span>
+                Design a Time Series Agent for hourly load forecasting and anomaly alerts.
+              </div>
+              <span class="prompt-copy">Copy</span>
+            </button>
+            <button class="prompt-item" data-copy="What does AION contribute at each layer, and which parts demonstrate cross-cell reuse?">
+              <div>
+                <span class="prompt-tag">Audit</span>
+                What does AION contribute at each layer, and which modules are reusable?
+              </div>
+              <span class="prompt-copy">Copy</span>
+            </button>
+            <button class="prompt-item" data-copy="Which benchmarks test temporal validity and process validity, and where is their official code?">
+              <div>
+                <span class="prompt-tag">Benchmarks</span>
+                Which benchmarks verify temporal validity and process validity?
+              </div>
+              <span class="prompt-copy">Copy</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal White Footer -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Time Series Agents Survey · 163 Works · 607 Modules</span>
+      <div class="footer-links">
+        <a href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey" target="_blank" rel="noopener">GitHub</a>
+        <a href="paper/Time-Series-Agents-Survey.pdf" target="_blank" rel="noopener">PDF</a>
+        <a href="data/paper_cards.json" target="_blank" rel="noopener">JSON</a>
+        <a href="https://github.com/PoorOtterBob/Time-Series-Agents-Survey/issues" target="_blank" rel="noopener">Contribute</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full Paper Card Inspector Modal -->
+  <div class="modal-backdrop" id="cardModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet" id="cardModalSheet"></div>
+  </div>
+
+  <script src="assets/site.js" defer></script>
+</body>
+</html>
