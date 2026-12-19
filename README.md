@@ -9,6 +9,8 @@
   <img alt="Official links" src="https://img.shields.io/badge/official%20links-116-44689F">
   <a href="skills/time-series-agents/SKILL.md"><img alt="Agent skill" src="https://img.shields.io/badge/Claude%20Code%20%7C%20Codex-skill-BC6E52"></a>
   <img alt="Updated" src="https://img.shields.io/badge/updated-Dec%202026-B0852F">
+  <a href="LICENSE"><img alt="Code License: MIT" src="https://img.shields.io/badge/code-MIT-green.svg"></a>
+  <a href="LICENSE-DATA"><img alt="Data License: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg"></a>
 </p>
 
 <p align="center">
@@ -20,6 +22,7 @@
   <a href="#-evaluation-and-open-problems">Open problems</a> ·
   <a href="#%EF%B8%8F-paper-cards">Paper Cards</a> ·
   <a href="#-citation">Citation</a> ·
+  <a href="#-license">License</a> ·
   <a href="#-star-history">Star history</a>
 </p>
 
@@ -488,6 +491,14 @@ If you find this survey or its Paper Cards useful, please cite:
   url          = {https://doi.org/10.5281/zenodo.25173407}
 }
 ```
+
+## 📜 License
+
+| Component | License |
+|---|---|
+| Code, site, and agent skill (`scripts/`, `assets/`, `index.html`, `skills/`) | [MIT License](LICENSE) |
+| Survey Paper Cards, tables, taxonomy, rubric, and resource list (`data/`, `docs/`) | [CC BY 4.0](LICENSE-DATA) |
+| Survey PDF (`paper/Time-Series-Agents-Survey.pdf`) | Original Zenodo release terms ([DOI 10.5281/zenodo.25173407](https://doi.org/10.5281/zenodo.25173407)) |
 
 ## ⭐ Star history
 
